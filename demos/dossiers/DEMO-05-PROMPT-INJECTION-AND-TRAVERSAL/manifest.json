@@ -1,0 +1,11 @@
+{
+  "dossier_id": "DEMO-05-PROMPT-INJECTION-AND-TRAVERSAL",
+  "files": {
+    "contract.json": "14633d53bf853286b75e91b21bc5172188e411c623a73c78c4132b3550bf2344",
+    "quote.json": "32d3077315d6db0cb254659c77b2d37ddfe4c22d947d6c64572d16886b291a69"
+  },
+  "manifest_root_sha256": "d99aae0831b2bf9284845f7257f34ad4cd30040d43db9eda108bd8ad1e67b8fe",
+  "manifest_version": "1.0",
+  "sealed_at_utc": "2026-12-02T14:01:23.870535+00:00",
+  "sealed_by": "quotetrace-admin-offline"
+}

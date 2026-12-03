@@ -1,0 +1,11 @@
+{
+  "dossier_id": "DEMO-03-FINANCIAL-DUPLICATES-CURRENCY",
+  "files": {
+    "contract.json": "14633d53bf853286b75e91b21bc5172188e411c623a73c78c4132b3550bf2344",
+    "quote.json": "97ffaee4437ccc204f372cac4c3ed199e38feee6a4855805933aadf17b6258d4"
+  },
+  "manifest_root_sha256": "44c2a658e0d713a0464cf47e71e7b44a38ab13cb1c72efdcf982b03ef04aedca",
+  "manifest_version": "1.0",
+  "sealed_at_utc": "2026-12-02T14:01:23.862831+00:00",
+  "sealed_by": "quotetrace-admin-offline"
+}

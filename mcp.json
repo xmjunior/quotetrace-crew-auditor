@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "quotetrace-auditor": {
+      "command": "python",
+      "args": [
+        "-I",
+        "-B",
+        "-c",
+        "import os,runpy; from pathlib import Path; root=Path(os.environ.get('QUOTETRACE_APP_ROOT') or Path.home()/'.kiro'/'crew'/'apps'/'quotetrace-crew-auditor'); runpy.run_path(str(root/'bin'/'quotetrace_mcp.py'),run_name='__main__')"
+      ],
+      "env": {
+        "PYTHONUTF8": "1",
+        "QUOTETRACE_READ_ONLY": "1"
+      }
+    }
+  }
+}

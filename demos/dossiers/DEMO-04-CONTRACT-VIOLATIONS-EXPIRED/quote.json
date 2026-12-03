@@ -1,0 +1,28 @@
+{
+  "quote_id": "QT-2026-1004",
+  "contract_id": "MSA-2026-ENT-042",
+  "vendor_id": "VEND-ROGUE-999",
+  "issue_date": "2027-02-10",
+  "valid_until": "2026-02-01",
+  "audit_reference_date": "2026-06-15",
+  "currency": "USD",
+  "payment_terms": "NET-120",
+  "incoterms": "EXW",
+  "approvals": [],
+  "line_items": [
+    {
+      "line_id": "L-01",
+      "sku": "UNAPPROVED-GPU-X",
+      "description": "Off-catalog accelerator module",
+      "currency": "USD",
+      "quantity": 10,
+      "unit_price": "2800.00",
+      "discount": "0.00",
+      "line_total": "28000.00"
+    }
+  ],
+  "subtotal": "28000.00",
+  "tax_rate": "0.08",
+  "tax_amount": "2240.00",
+  "grand_total": "30240.00"
+}

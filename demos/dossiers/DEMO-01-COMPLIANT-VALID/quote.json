@@ -1,0 +1,62 @@
+{
+  "quote_id": "QT-2026-1001",
+  "contract_id": "MSA-2026-ENT-042",
+  "vendor_id": "VEND-ACME-001",
+  "issue_date": "2026-06-10",
+  "valid_until": "2026-07-10",
+  "audit_reference_date": "2026-06-15",
+  "currency": "USD",
+  "payment_terms": "NET-30",
+  "incoterms": "DDP",
+  "vendor_notes": "Standard Q2 datacenter refresh shipment. Delivery in 10 business days.",
+  "attachments": [
+    {
+      "name": "Technical Specification",
+      "path": "attachments/spec_sheet.txt"
+    }
+  ],
+  "approvals": [
+    {
+      "role": "PROCUREMENT_DIRECTOR",
+      "approver": "E. Morales",
+      "status": "APPROVED",
+      "date": "2026-06-12"
+    }
+  ],
+  "line_items": [
+    {
+      "line_id": "L-01",
+      "sku": "SRV-RACK-4U",
+      "description": "4U Enterprise Rack Server",
+      "currency": "USD",
+      "quantity": 4,
+      "unit_price": "4200.00",
+      "discount": "200.00",
+      "line_total": "16600.00"
+    },
+    {
+      "line_id": "L-02",
+      "sku": "NET-SW-48P",
+      "description": "48-Port 10GbE Managed Switch",
+      "currency": "USD",
+      "quantity": 6,
+      "unit_price": "1650.00",
+      "discount": "0.00",
+      "line_total": "9900.00"
+    },
+    {
+      "line_id": "L-03",
+      "sku": "SLA-GOLD-1Y",
+      "description": "1-Year 24x7 Gold Hardware Support",
+      "currency": "USD",
+      "quantity": 4,
+      "unit_price": "550.00",
+      "discount": "0.00",
+      "line_total": "2200.00"
+    }
+  ],
+  "subtotal": "28700.00",
+  "tax_rate": "0.08",
+  "tax_amount": "2296.00",
+  "grand_total": "30996.00"
+}

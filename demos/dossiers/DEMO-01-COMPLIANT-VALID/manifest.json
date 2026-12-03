@@ -1,0 +1,12 @@
+{
+  "dossier_id": "DEMO-01-COMPLIANT-VALID",
+  "files": {
+    "attachments/spec_sheet.txt": "4be283d72b440d53f96b1273e02c36ea9765747426559c71480b3ba70a6cd281",
+    "contract.json": "14633d53bf853286b75e91b21bc5172188e411c623a73c78c4132b3550bf2344",
+    "quote.json": "29d4c829c3d105c701abcc3734b68ba22615a731a0c1f09076f5b567213904d1"
+  },
+  "manifest_root_sha256": "49c91c615ef988cc56ebec279edc58643ce12010b69f8a8e5990c91e8b66e0ec",
+  "manifest_version": "1.0",
+  "sealed_at_utc": "2026-12-02T14:01:23.849485+00:00",
+  "sealed_by": "quotetrace-admin-offline"
+}

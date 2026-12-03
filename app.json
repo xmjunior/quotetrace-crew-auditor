@@ -1,0 +1,57 @@
+{
+  "name": "quotetrace-crew-auditor",
+  "displayName": "QuoteTrace Crew Auditor",
+  "description": "Read-only deterministic procurement quote auditing crew with cryptographic independent trust-anchor provenance verification, financial/contractual rule enforcement, and strict path confinement.",
+  "license": "MIT",
+  "agents": [
+    "agents/quotetrace-auditor.json",
+    "agents/quotetrace-provenance-verifier.json"
+  ],
+  "skills": [
+    "skills/provenance-verification",
+    "skills/contract-commercial-audit",
+    "skills/security-boundary-enforcement"
+  ],
+  "version": "1.0.2",
+  "author": "QuoteTrace team",
+  "tags": [
+    "procurement",
+    "audit",
+    "security"
+  ],
+  "mcpServers": {
+    "quotetrace-auditor": {
+      "command": "python",
+      "args": [
+        "-I",
+        "-B",
+        "-c",
+        "import os,runpy; from pathlib import Path; root=Path(os.environ.get('QUOTETRACE_APP_ROOT') or Path.home()/'.kiro'/'crew'/'apps'/'quotetrace-crew-auditor'); runpy.run_path(str(root/'bin'/'quotetrace_mcp.py'),run_name='__main__')"
+      ],
+      "env": {
+        "PYTHONUTF8": "1",
+        "QUOTETRACE_READ_ONLY": "1"
+      }
+    }
+  },
+  "platform": {
+    "os": [
+      "windows",
+      "linux",
+      "macos"
+    ]
+  },
+  "permissions": {
+    "api": [],
+    "events": [],
+    "mcpTools": [],
+    "storage": false,
+    "cron": false,
+    "network": false
+  },
+  "highlights": [
+    "Independent trust anchor blocks locally rehashed tampering",
+    "Exact financial and contractual checks",
+    "Five deterministic read-only MCP tools"
+  ]
+}

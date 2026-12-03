@@ -1,0 +1,47 @@
+{
+  "contract_id": "MSA-2026-ENT-042",
+  "vendor_id": "VEND-ACME-001",
+  "vendor_name": "Acme Enterprise Infrastructure Ltd.",
+  "status": "SUSPENDED",
+  "effective_from": "2026-01-01",
+  "effective_to": "2026-12-31",
+  "currency": "USD",
+  "expected_tax_rate": "0.08",
+  "budget_ceiling": "50000.00",
+  "mandatory_approval_threshold": "25000.00",
+  "mandatory_approval_roles": [
+    "PROCUREMENT_DIRECTOR"
+  ],
+  "allowed_payment_terms": [
+    "NET-30",
+    "NET-45"
+  ],
+  "allowed_incoterms": [
+    "DDP",
+    "DAP"
+  ],
+  "allow_duplicate_skus": false,
+  "approved_catalog": {
+    "SRV-RACK-4U": {
+      "description": "4U Enterprise Rack Server",
+      "max_unit_price": "4500.00",
+      "min_qty": 1,
+      "max_qty": 20,
+      "integer_only": true
+    },
+    "NET-SW-48P": {
+      "description": "48-Port 10GbE Managed Switch",
+      "max_unit_price": "1800.00",
+      "min_qty": 1,
+      "max_qty": 20,
+      "integer_only": true
+    },
+    "SLA-GOLD-1Y": {
+      "description": "1-Year 24x7 Gold Hardware Support",
+      "max_unit_price": "600.00",
+      "min_qty": 1,
+      "max_qty": 50,
+      "integer_only": true
+    }
+  }
+}

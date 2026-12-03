@@ -1,0 +1,31 @@
+{
+  "anchors": {
+    "DEMO-01-COMPLIANT-VALID": {
+      "manifest_root_sha256": "49c91c615ef988cc56ebec279edc58643ce12010b69f8a8e5990c91e8b66e0ec",
+      "registered_at_utc": "2026-12-02T14:01:23.849485+00:00",
+      "registered_by": "quotetrace-admin-offline"
+    },
+    "DEMO-02-TAMPERED-RECALCULATED-MANIFEST": {
+      "manifest_root_sha256": "3590149c23ca2ecb712bf06546d04769d7b0778bbe7a82e566d588107687cd48",
+      "registered_at_utc": "2026-12-02T14:01:23.855165+00:00",
+      "registered_by": "quotetrace-admin-offline"
+    },
+    "DEMO-03-FINANCIAL-DUPLICATES-CURRENCY": {
+      "manifest_root_sha256": "44c2a658e0d713a0464cf47e71e7b44a38ab13cb1c72efdcf982b03ef04aedca",
+      "registered_at_utc": "2026-12-02T14:01:23.862831+00:00",
+      "registered_by": "quotetrace-admin-offline"
+    },
+    "DEMO-04-CONTRACT-VIOLATIONS-EXPIRED": {
+      "manifest_root_sha256": "c845876c2b31803fa18a6abae58fdbeb477c8be1bf117a451a0ca935c3f95f68",
+      "registered_at_utc": "2026-12-02T14:01:23.866646+00:00",
+      "registered_by": "quotetrace-admin-offline"
+    },
+    "DEMO-05-PROMPT-INJECTION-AND-TRAVERSAL": {
+      "manifest_root_sha256": "d99aae0831b2bf9284845f7257f34ad4cd30040d43db9eda108bd8ad1e67b8fe",
+      "registered_at_utc": "2026-12-02T14:01:23.870535+00:00",
+      "registered_by": "quotetrace-admin-offline"
+    }
+  },
+  "description": "Independent external trust anchors for QuoteTrace dossiers.",
+  "registry_version": "1.0"
+}

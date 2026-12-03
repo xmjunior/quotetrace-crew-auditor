@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quotetrace-crew-auditor"
+version = "1.0.2"
+description = "Read-only deterministic procurement quote auditing engine and Kiro Crew MCP integration"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+quotetrace-mcp = "quotetrace_auditor.mcp_server:main"
+quotetrace-audit = "quotetrace_auditor.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["quotetrace_auditor*"]

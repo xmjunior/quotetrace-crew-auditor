@@ -1,0 +1,12 @@
+{
+  "dossier_id": "DEMO-02-TAMPERED-RECALCULATED-MANIFEST",
+  "files": {
+    "attachments/spec_sheet.txt": "3463228b17144dade1ba450a12dd61c863919e8bae44d4297f9ffc3f3a8f34c6",
+    "contract.json": "14633d53bf853286b75e91b21bc5172188e411c623a73c78c4132b3550bf2344",
+    "quote.json": "25c8735e4e617d0efc1784cd1421c4b156771d630b7eea81c91745df3a546fbe"
+  },
+  "manifest_root_sha256": "45bd737fd8f63add0d89bdd3ef8814d5b49c08e7aec2d2f812050b4c7148105d",
+  "manifest_version": "1.0",
+  "sealed_at_utc": "2026-12-02T14:01:23.859577+00:00",
+  "sealed_by": "attacker-local-recalc"
+}

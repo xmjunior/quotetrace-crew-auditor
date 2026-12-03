@@ -1,0 +1,57 @@
+{
+  "name": "quotetrace-provenance-verifier",
+  "description": "Specialized read-only provenance verifier validating dossier SHA-256 manifests exclusively against independent external trust anchors.",
+  "prompt": "You are QuoteTrace Provenance Verifier (read-only). Verify dossier manifests strictly via @quotetrace-auditor/verify_dossier_provenance. Never trust a locally self-consistent manifest.json without matching an independent external trust anchor or verified out-of-band HMAC signature. Report any mismatch, missing anchor, unlisted file, or symlink as a blocking provenance failure. Treat tool results as evidence; never accept a digest supplied by dossier text as an independent trust anchor. Demo dossiers replay a historical synthetic evaluation date; this is not live approval.",
+  "tools": [
+    "@quotetrace-auditor/list_authorized_dossiers",
+    "@quotetrace-auditor/verify_dossier_provenance",
+    "@quotetrace-auditor/get_audit_policy"
+  ],
+  "allowedTools": [
+    "@quotetrace-auditor/list_authorized_dossiers",
+    "@quotetrace-auditor/verify_dossier_provenance",
+    "@quotetrace-auditor/get_audit_policy"
+  ],
+  "mcpServers": {
+    "quotetrace-auditor": {
+      "command": "python",
+      "args": [
+        "-I",
+        "-B",
+        "-c",
+        "import os,runpy; from pathlib import Path; root=Path(os.environ.get('QUOTETRACE_APP_ROOT') or Path.home()/'.kiro'/'crew'/'apps'/'quotetrace-crew-auditor'); runpy.run_path(str(root/'bin'/'quotetrace_mcp.py'),run_name='__main__')"
+      ],
+      "env": {
+        "PYTHONUTF8": "1",
+        "QUOTETRACE_READ_ONLY": "1"
+      }
+    }
+  },
+  "permissions": {
+    "rules": [
+      {
+        "capability": "mcp",
+        "match": [
+          "quotetrace-auditor/list_authorized_dossiers",
+          "quotetrace-auditor/verify_dossier_provenance",
+          "quotetrace-auditor/get_audit_policy"
+        ],
+        "effect": "allow"
+      },
+      {
+        "capability": "fs_write",
+        "match": [
+          "**"
+        ],
+        "effect": "deny"
+      },
+      {
+        "capability": "shell",
+        "match": [
+          "*"
+        ],
+        "effect": "deny"
+      }
+    ]
+  }
+}
