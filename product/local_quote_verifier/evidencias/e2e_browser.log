@@ -1,0 +1,11 @@
+BROWSER_INJECTION_TEST: 10 PASS
+01 DOM real e scripts ejecutados
+02 Importación real CSV + huella SHA y vista previa
+03 Análisis real de presupuesto correcto
+04 Descargas reales JSON/CSV/HTML
+05 Recuperación real del informe y huella interna
+06 Rechazo real de total de línea erróneo
+07 Bloqueo de numero ambiguo en interfaz
+08 Hash de origen manipulado rechazado
+09 JSON QuoteTrace Crew + contrato real en DOM
+10 0 JavaScript uncaught exceptions

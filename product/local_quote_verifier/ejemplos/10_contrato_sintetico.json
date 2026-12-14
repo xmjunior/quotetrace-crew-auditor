@@ -1,0 +1,12 @@
+{
+  "contract_id":"CONTR-2026-01",
+  "currency":"EUR",
+  "expected_tax_rate":"0.21",
+  "budget_ceiling":"15000.00",
+  "allowed_payment_terms":["NET-30","NET-45"],
+  "allowed_incoterms":["DAP","DDP"],
+  "approved_catalog":{
+    "MAT-100":{"max_unit_price":"4500.00","min_qty":1,"max_qty":20,"integer_only":true},
+    "INS-200":{"max_unit_price":"300.00","min_qty":1,"max_qty":20,"integer_only":true}
+  }
+}

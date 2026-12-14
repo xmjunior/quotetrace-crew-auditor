@@ -1,0 +1,196 @@
+TAP version 13
+# Subtest: CSV ES válido: solo revisión de procedencia, matemáticas correctas
+ok 1 - CSV ES válido: solo revisión de procedencia, matemáticas correctas
+  ---
+  duration_ms: 8.627736
+  type: 'test'
+  ...
+# Subtest: CSV Brasil válido con millares y coma decimal
+ok 2 - CSV Brasil válido con millares y coma decimal
+  ---
+  duration_ms: 2.496779
+  type: 'test'
+  ...
+# Subtest: Incoherencia de total línea bloquea
+ok 3 - Incoherencia de total línea bloquea
+  ---
+  duration_ms: 1.047659
+  type: 'test'
+  ...
+# Subtest: Referencia duplicada y dos monedas incompatibles bloquean
+ok 4 - Referencia duplicada y dos monedas incompatibles bloquean
+  ---
+  duration_ms: 1.067944
+  type: 'test'
+  ...
+# Subtest: No adivina la cantidad ambigua 1.234
+ok 5 - No adivina la cantidad ambigua 1.234
+  ---
+  duration_ms: 1.406862
+  type: 'test'
+  ...
+# Subtest: Cantidad cero bloquea
+ok 6 - Cantidad cero bloquea
+  ---
+  duration_ms: 0.778711
+  type: 'test'
+  ...
+# Subtest: Incompleto no da falso resultado positivo
+ok 7 - Incompleto no da falso resultado positivo
+  ---
+  duration_ms: 1.091275
+  type: 'test'
+  ...
+# Subtest: CSV malformado se rechaza
+ok 8 - CSV malformado se rechaza
+  ---
+  duration_ms: 1.085942
+  type: 'test'
+  ...
+# Subtest: CSV de cabeceras repetidas se bloquea
+ok 9 - CSV de cabeceras repetidas se bloquea
+  ---
+  duration_ms: 0.453852
+  type: 'test'
+  ...
+# Subtest: CSV número inválido y exactitud BigInt, no floats
+ok 10 - CSV número inválido y exactitud BigInt, no floats
+  ---
+  duration_ms: 0.655873
+  type: 'test'
+  ...
+# Subtest: Un SHA esperado diferente bloquea, no autentica vendedor
+ok 11 - Un SHA esperado diferente bloquea, no autentica vendedor
+  ---
+  duration_ms: 3.444701
+  type: 'test'
+  ...
+# Subtest: JSON compatible con QuoteTrace Crew válido aritméticamente
+ok 12 - JSON compatible con QuoteTrace Crew válido aritméticamente
+  ---
+  duration_ms: 1.628711
+  type: 'test'
+  ...
+# Subtest: Contrato JSON permite comprobaciones de precio y tax rate
+ok 13 - Contrato JSON permite comprobaciones de precio y tax rate
+  ---
+  duration_ms: 1.882048
+  type: 'test'
+  ...
+# Subtest: JSON rechazado si claves duplicadas en profundidad
+ok 14 - JSON rechazado si claves duplicadas en profundidad
+  ---
+  duration_ms: 0.160612
+  type: 'test'
+  ...
+# Subtest: Contrato adverso detecta precio sobre límite
+ok 15 - Contrato adverso detecta precio sobre límite
+  ---
+  duration_ms: 0.578929
+  type: 'test'
+  ...
+# Subtest: Repetición determinista sin mutar archivo
+ok 16 - Repetición determinista sin mutar archivo
+  ---
+  duration_ms: 1.652505
+  type: 'test'
+  ...
+# Subtest: El CSV exportado neutraliza fórmulas sin eliminar datos
+ok 17 - El CSV exportado neutraliza fórmulas sin eliminar datos
+  ---
+  duration_ms: 0.339765
+  type: 'test'
+  ...
+# Subtest: Informe escapa HTML y es imprimible
+ok 18 - Informe escapa HTML y es imprimible
+  ---
+  duration_ms: 0.465707
+  type: 'test'
+  ...
+# Subtest: No opera en rutas: sólo bytes; no puede abrir archivos por nombre
+ok 19 - No opera en rutas: sólo bytes; no puede abrir archivos por nombre
+  ---
+  duration_ms: 0.566267
+  type: 'test'
+  ...
+# Subtest: IVA incorrecto se rechaza frente a cálculo exacto
+ok 20 - IVA incorrecto se rechaza frente a cálculo exacto
+  ---
+  duration_ms: 0.777318
+  type: 'test'
+  ...
+# Subtest: Tasa de impuesto CSV sin elección explícita se bloquea
+ok 21 - Tasa de impuesto CSV sin elección explícita se bloquea
+  ---
+  duration_ms: 0.521319
+  type: 'test'
+  ...
+# Subtest: Subtotal falso con líneas correctas se bloquea
+ok 22 - Subtotal falso con líneas correctas se bloquea
+  ---
+  duration_ms: 0.510209
+  type: 'test'
+  ...
+# Subtest: Presupuesto JSON con line_id duplicado se bloquea aunque SKU distinto
+ok 23 - Presupuesto JSON con line_id duplicado se bloquea aunque SKU distinto
+  ---
+  duration_ms: 0.788654
+  type: 'test'
+  ...
+# Subtest: Contrato precio y cantidad permitida, más plazo no autorizado
+ok 24 - Contrato precio y cantidad permitida, más plazo no autorizado
+  ---
+  duration_ms: 1.002407
+  type: 'test'
+  ...
+# Subtest: Contrato pendiente de aprobación bloquea
+ok 25 - Contrato pendiente de aprobación bloquea
+  ---
+  duration_ms: 1.038109
+  type: 'test'
+  ...
+# Subtest: Contrato con vigencia caducada y presupuesto vencido bloquea
+ok 26 - Contrato con vigencia caducada y presupuesto vencido bloquea
+  ---
+  duration_ms: 0.919609
+  type: 'test'
+  ...
+# Subtest: Contrato distinto al presupuesto bloquea
+ok 27 - Contrato distinto al presupuesto bloquea
+  ---
+  duration_ms: 0.902225
+  type: 'test'
+  ...
+# Subtest: CSV comilla escapada y salto de línea en descripción no rompe totales
+ok 28 - CSV comilla escapada y salto de línea en descripción no rompe totales
+  ---
+  duration_ms: 0.426695
+  type: 'test'
+  ...
+# Subtest: CSV filas con diferente número de columnas se rechazan
+ok 29 - CSV filas con diferente número de columnas se rechazan
+  ---
+  duration_ms: 0.484898
+  type: 'test'
+  ...
+# Subtest: Ruta traversal en nombre nunca se abre desde el motor
+ok 30 - Ruta traversal en nombre nunca se abre desde el motor
+  ---
+  duration_ms: 0.941193
+  type: 'test'
+  ...
+# Subtest: Prueba SHA-256 sin SubtleCrypto contra OpenSSL y bordes de bloque
+ok 31 - Prueba SHA-256 sin SubtleCrypto contra OpenSSL y bordes de bloque
+  ---
+  duration_ms: 6.966042
+  type: 'test'
+  ...
+1..31
+# tests 31
+# suites 0
+# pass 31
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 165.447747

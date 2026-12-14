@@ -1,0 +1,13 @@
+EJECUCIÓN REAL 14/12/2026 - Mario Belmonte Consulting Group
+Producto: verificador local de presupuestos industriales (candidata V1.0)
+- 31/31 pruebas deterministas Node.js 22 PASS.
+- 10/10 comprobaciones funcionales de la interfaz DOM ejecutadas en Chromium real PASS.
+  El HTML/JS se inyectó en about:blank porque el entorno prohíbe navegar a file:// y localhost.
+  No equivale a aceptación de INICIAR_WINDOWS.bat ni Microsoft Edge del cliente.
+- Oráculo independiente Python Decimal PASS: subtotal 9.050,00; IVA 1.900,50; total 10.950,50 EUR.
+- PDF real de una página generado desde informe HTML usando Chromium y revisado visualmente.
+- Sin API, cuentas externas, instalación, servidor de pago, modificación de archivos de origen ni envío a clientes.
+- Fuente de ejemplo: 01_presupuesto_correcto_ES.csv.
+- Estado de procedencia de proveedor: NO VERIFICADA; coincidencia SHA no acredita autenticidad.
+- Windows native: PENDIENTE DE ACEPTACIÓN.
+- Ingresos / ventas: CERO OPERACIONES ACREDITADAS.

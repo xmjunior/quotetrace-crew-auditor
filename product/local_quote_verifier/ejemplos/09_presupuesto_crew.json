@@ -1,0 +1,18 @@
+{
+  "quote_id": "MB-DEMO-001",
+  "contract_id": "CONTR-2026-01",
+  "vendor_id": "SYNTHETIC",
+  "issue_date": "2026-12-01",
+  "valid_until": "2027-01-31",
+  "currency": "EUR",
+  "payment_terms": "NET-30",
+  "incoterms": "DAP",
+  "line_items": [
+    {"line_id":"L-1","sku":"MAT-100","description":"Material de acero","quantity":2,"unit_price":"4200.00","discount":"100.00","line_total":"8300.00","currency":"EUR"},
+    {"line_id":"L-2","sku":"INS-200","description":"Montaje","quantity":3,"unit_price":"250.00","discount":"0.00","line_total":"750.00","currency":"EUR"}
+  ],
+  "subtotal":"9050.00",
+  "tax_rate":"0.21",
+  "tax_amount":"1900.50",
+  "grand_total":"10950.50"
+}
