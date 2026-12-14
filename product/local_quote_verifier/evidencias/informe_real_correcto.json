@@ -1,0 +1,55 @@
+{
+  "schema": "mb.quote.audit.v1",
+  "source_format": "CSV",
+  "source_name": "01_presupuesto_correcto_ES.csv",
+  "source_sha256": "77276b11559d409327da62a79d0d832a51beb53eed49719852f4c67415b4ccf2",
+  "contract_sha256": null,
+  "mapping": {
+    "reference": 0,
+    "description": 1,
+    "quantity": 2,
+    "unitPrice": 3,
+    "lineTotal": 5,
+    "discount": 4,
+    "currency": 6,
+    "taxRate": 8,
+    "taxAmount": 9,
+    "subtotal": 7,
+    "grandTotal": 10,
+    "quoteId": null
+  },
+  "verdict": "REVISIÓN HUMANA",
+  "financial_status": "CÁLCULOS CORRECTOS",
+  "supplier_authenticity": "NO_VERIFICADA",
+  "issues": [
+    {
+      "code": "PROCEDENCIA_NO_VERIFICADA",
+      "severity": "REVISAR",
+      "detail": "El SHA-256 identifica los bytes analizados, no autentica al proveedor",
+      "row": 0,
+      "field": ""
+    }
+  ],
+  "rows": [
+    {
+      "row": 2,
+      "reference": "MAT-100",
+      "currency": "EUR",
+      "expected": "8300.00",
+      "declared": "8300.00"
+    },
+    {
+      "row": 3,
+      "reference": "INS-200",
+      "currency": "EUR",
+      "expected": "750.00",
+      "declared": "750.00"
+    }
+  ],
+  "metrics": {
+    "computedSubtotal": "9050.00",
+    "declaredLineSum": "9050.00",
+    "currency": "EUR"
+  },
+  "receipt_sha256": "02a0b6d909b1b95f24058cfb4662dec0b42453c16e3380ef071bea0f4fc4291c"
+}
